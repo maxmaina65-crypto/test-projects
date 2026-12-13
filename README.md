@@ -1,18 +1,6 @@
-# Python Calculator
+# Test Projects
 
-A command-line calculator that does addition, subtraction, multiplication,
-division, exponentiation, modulus, area and perimeter.
+My small Python practice projects.
 
-## Requirements
-Python 3.10 or newer
-
-## How to run
-1. Click **Code > Download ZIP** and extract it, or run:
-   ```
-   git clone https://github.com/maxmaina65-crypto/test-projects.git
-   ```
-2. Open a terminal in the project folder.
-3. Run:
-   ```
-   python calculator.py
-   ```
+- [Calculator](calculator/): basic maths, area and perimeter
+- [Temperature Converter](Temp%20converter%20python/): Celsius to Fahrenheit and Kelvin
