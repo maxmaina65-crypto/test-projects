@@ -158,6 +158,16 @@ match action:
                 area = 0.5 * base * height
                 print('The area of the triangle is:', area)
 
+        opinion = input('Do you want to perform another operation? (yes/no): ').strip().lower()
+        if opinion == 'yes':
+            # Restart the calculator
+            exec(open(__file__).read())
+        elif opinion == 'no':
+            print('Exiting the calculator. Goodbye!')
+        else:
+            print('Invalid input. Exiting the calculator. Goodbye!')
+        
+
     case 'Perimeter':
         shape = input('Enter the shape (Circle, Rectangle, Triangle): ').strip().title()
         match shape:
