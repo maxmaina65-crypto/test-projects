@@ -104,13 +104,13 @@ match action:
     case 'Exponentiation':
         base = float(input('Enter the base number: '))
         exponent = float(input('Enter the exponent: '))
-        result = base ** exponent
-        print('The result is:', result)
         if base < 0 and exponent % 1 != 0:
             print('Warning: The result is a complex number.')
         elif base == 0 and exponent <= 0:
             print('Warning: The result is undefined (0 raised to a non-positive exponent).')
+       
         else:
+            result = base ** exponent
             print('The result is:', result)
             opinion = input('Do you want to perform another operation? (yes/no): ').strip().lower()
             if opinion == 'yes':
