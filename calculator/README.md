@@ -11,9 +11,8 @@ Python 3.10 or newer
    ```
    git clone https://github.com/maxmaina65-crypto/test-projects.git
    ```
-2. Open a terminal in the project folder.
+2. Open a terminal in the `test-projects` folder (`test-projects-main` if you downloaded the ZIP).
 3. Run:
    ```
-   cd test-projects
    python calculator/calculator.py
    ```
