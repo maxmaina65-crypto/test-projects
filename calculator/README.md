@@ -14,5 +14,6 @@ Python 3.10 or newer
 2. Open a terminal in the project folder.
 3. Run:
    ```
-   python calculator.py
+   cd test-projects
+   python calculator/calculator.py
    ```
